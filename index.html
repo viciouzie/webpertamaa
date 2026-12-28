@@ -463,13 +463,180 @@ tr:last-child td{
   display:flex;
   gap:12px;
   justify-content:center;
-  margin:18px 0}.attendance-actions .btn{min-width:140px;padding:15px}.camera-preview{width:100%;max-width:320px;aspect-ratio:4/3;object-fit:cover;background:#0f172a;border-radius:12px}.chart-bars{height:170px;display:flex;align-items:end;gap:13px;padding:12px 4px 0}.chart-col{flex:1;text-align:center;font-size:10px;color:var(--muted)}.chart-bar{background:#bfdbfe;border-radius:6px 6px 2px 2px;min-height:8px;margin-bottom:8px}.chart-bar span{display:block;background:var(--blue);border-radius:6px 6px 2px 2px;height:100%}.toast{position:fixed;right:20px;bottom:20px;background:#172b4d;color:#fff;padding:13px 17px;border-radius:10px;z-index:90;box-shadow:var(--shadow)}.hidden{display:none!important}
+  margin:18px 0
+}
+.attendance-actions .btn{
+  min-width:140px;
+  padding:15px
+}
+.camera-preview{
+  width:100%;
+  max-width:320px;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  background:#0f172a;
+  border-radius:12px
+}
+.chart-bars{
+  height:170px;
+  display:flex;
+  align-items:end;
+  gap:13px;
+  padding:12px 4px 0
+}
+.chart-col{
+  flex:1;
+  text-align:center;
+  font-size:10px;
+  color:var(--muted)
+}
+.chart-bar{
+  background:#bfdbfe;
+  border-radius:6px 6px 2px 2px;
+  min-height:8px;
+  margin-bottom:8px
+}
+.chart-bar span{
+  display:block;
+  background:var(--blue);
+  border-radius:6px 6px 2px 2px;
+  height:100%
+}
+.toast{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#172b4d;
+  color:#fff;
+  padding:13px 17px;
+  border-radius:10px;
+  z-index:90;
+  box-shadow:var(--shadow)
+}.hidden{
+  display:none!important
+}
 
 
-.icon-btn{width:36px;height:36px;border:1px solid var(--border);background:#fff;border-radius:9px;color:#64748b}.tabs{display:flex;gap:5px;border-bottom:1px solid var(--border);margin-bottom:16px}.tab{padding:10px 13px;color:var(--muted);font-size:12px;font-weight:700;border:0;background:transparent;border-bottom:2px solid transparent}.tab.active{color:var(--blue);border-color:var(--blue)}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.calendar div{padding:10px 3px;text-align:center;border-radius:7px;font-size:11px}.calendar .day{background:#f8fafc}.calendar .today{background:#dbeafe;color:#1d4ed8;font-weight:800}.calendar .scheduled{border:1px solid #bfdbfe}.profile-row{display:flex;align-items:center;gap:15px}.profile-row .avatar{width:55px;height:55px;font-size:17px}.pill{border-radius:30px;padding:6px 10px;background:#eff6ff;color:#2563eb;font-size:10px;font-weight:700}
+.icon-btn{
+  width:36px;
+  height:36px;
+  border:1px solid var(--border);
+  background:#fff;
+  border-radius:9px;
+  color:#64748b
+}.tabs{
+  display:flex;
+  gap:5px;
+  border-bottom:1px solid var(--border);
+  margin-bottom:16px
+}.tab{
+  padding:10px 13px;
+  color:var(--muted);
+  font-size:12px;
+  font-weight:700;
+  border:0;
+  background:transparent;
+  border-bottom:2px solid transparent
+}.tab.active{
+  color:var(--blue);
+  border-color:var(--blue)
+}.calendar{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:5px
+}.calendar div{
+  padding:10px 3px;
+  text-align:center;
+  border-radius:7px;
+  font-size:11px
+}.calendar .day{
+  background:#f8fafc
+}.calendar .today{
+  background:#dbeafe;
+  color:#1d4ed8;
+  font-weight:800
+}.calendar .scheduled{
+   border:1px solid #bfdbfe
+}.profile-row{
+   display:flex;
+   align-items:center;
+   gap:15px
+}.profile-row .avatar{
+   width:55px;
+   height:55px;
+   font-size:17px
+}.pill{
+   border-radius:30px;
+   padding:6px 10px;
+   background:#eff6ff;
+   color:#2563eb;
+   font-size:10px;
+   font-weight:700
+}
 
 
-@media(max-width:1100px){.sidebar{width:215px}.main{margin-left:215px}.content{padding:23px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.sidebar{display:none}.main{margin-left:0;padding-bottom:72px}.topbar{height:63px;padding:0 16px}.content{padding:19px 15px}.welcome{display:block}.welcome .btn{margin-top:13px}.stats{gap:10px}.card{padding:15px}.grid-2{grid-template-columns:1fr}.topbar h2{font-size:15px}.user-mini .user-copy{display:none}.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--border);display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));z-index:30}.bottom-nav a{color:#64748b;text-decoration:none;font-size:9px;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:48px}.bottom-nav a.active{color:var(--blue);font-weight:800}.bottom-nav b{font-size:17px}.table-wrap table{min-width:680px}.form-grid{grid-template-columns:1fr}.login-page{grid-template-columns:1fr}.login-hero{display:none}.login-panel{min-height:100vh;padding:25px}.search{min-width:0;flex:1}.attendance-actions{flex-direction:column}.attendance-actions .btn{width:100%}.clock{font-size:27px}}@media(min-width:761px) and (max-width:980px){.sidebar{width:72px;padding:18px 9px}.brand{justify-content:center;padding:0 0 25px}.brand-copy,.nav-label,.nav-link .nav-text,.sidebar-bottom .nav-text{display:none}.nav-link{justify-content:center;padding:12px 5px}.nav-link .ico{font-size:19px}.main{margin-left:72px}}
+@media(max-width:1100px){
+.sidebar{width:215px}
+.main{margin-left:215px}
+.content{padding:23px}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .sidebar{display:none}
+  .main{margin-left:0;padding-bottom:72px}
+  .topbar{height:63px;padding:0 16px}
+  .content{padding:19px 15px}
+  .welcome{display:block}
+  .welcome .btn{margin-top:13px}
+  .stats{gap:10px}
+  .card{padding:15px}
+  .grid-2{grid-template-columns:1fr}
+  .topbar h2{font-size:15px}
+  .user-mini .user-copy{display:none}
+  .bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    background:#fff;
+    border-top:1px solid var(--border);
+    display:flex;
+    justify-content:space-around;
+    padding:8px 3px calc(8px + env(safe-area-inset-bottom));z-index:30
+  }
+  .bottom-nav a{
+    color:#64748b;
+    text-decoration:none;
+    font-size:9px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    min-width:48px
+  }
+  .bottom-nav a.active{
+    color:var(--blue);
+    font-weight:800
+  }
+  .bottom-nav b{font-size:17px}
+  .table-wrap table{min-width:680px}
+  .form-grid{grid-template-columns:1fr}
+  .login-page{grid-template-columns:1fr}
+  .login-hero{display:none}
+  .login-panel{min-height:100vh;padding:25px}
+  .search{min-width:0;flex:1}
+  .attendance-actions{flex-direction:column}
+  .attendance-actions .btn{width:100%}
+  .clock{font-size:27px}
+}
+@media(min-width:761px) and (max-width:980px)
+{
+  .sidebar{width:72px;padding:18px 9px}
+  .brand{justify-content:center;padding:0 0 25px}
+  .brand-copy,.nav-label,.nav-link .nav-text,.sidebar-bottom .nav-text{display:none}
+  .nav-link{justify-content:center;padding:12px 5px}
+  .nav-link .ico{font-size:19px}.main{margin-left:72px}
+}
 
 
 /* Mobile responsive improvements */
@@ -548,12 +715,8 @@ tr:last-child td{
 <body><div id="app"></div>
 <script>
 const KEY='mld_absensi_v1';
-function seed(){const names=['Andi Saputra','Budi Santoso','Citra Lestari','Dewi Anggraini','Eko Pratama','Fajar Nugraha','Gita Permata','Hendra Wijaya','Intan Sari','Joko Susilo','Kiki Amelia','Lukman Hakim','Maya Putri','Nanda Akbar','Oki Setiawan','Putri Maharani','Rizky Ramadhan','Sinta Dewi','Teguh Firmansyah','Vina Oktavia'];const depts=['IT','Operasional','Finance','Human Resources'];const branches=[{id:1,name:'Kantor Pusat Jakarta',code:'JKT',address:'Jakarta Selatan',lat:-6.2251,lng:106.8107,radius:150,active:true},{id:2,name:'Cabang Bandung',code:'BDG',address:'Bandung, Jawa Barat',lat:-6.9175,lng:107.6191,radius:150,active:true},{id:3,name:'Cabang Surabaya',code:'SBY',address:'Surabaya, Jawa Timur',lat:-7.2575,lng:112.7521,radius:150,active:true}];const employees=names.map((name,i)=>({id:'MLD'+String(i+1).padStart(3,'0'),name,email:name.toLowerCase().replaceAll(' ','.')+'@mld.local',phone:'08'+String(1200000000+i),department:depts[i%4],position:['Staff','Supervisor','Officer','Coordinator'][i%4],branch:branches[i%3].id,role:i===0?'Admin':'Karyawan',status:'Aktif',joined:'2025-0'+(i%9+1)+'-01'}));const today=new Date().toISOString().slice(0,10);const attendance=[];for(let day=0;day<30;day++){const date=new Date();date.setDate(date.getDate()-day);const dateKey=date.toISOString().slice(0,10);employees.forEach((e,i)=>{if((i+day)%7===0)return;const late=(i+day)%5===0;attendance.push({id:Date.now()+day*100+i,employeeId:e.id,date:dateKey,checkIn:late?'08:17':'07:'+String(50+(i%10)).padStart(2,'0'),checkOut:day===0?'-':'15:02',status:late?'Terlambat':'Hadir',late:late?17:0,branch:e.branch})})}return{users:[{email:'superadmin@mld.local',password:'mld123',role:'Super Admin',name:'Super Administrator',employeeId:'MLD000'},{email:'admin@mld.local',password:'mld123',role:'Admin',name:'Admin MLD',employeeId:'MLD001'},{email:'karyawan@mld.local',password:'mld123',role:'Karyawan',name:'Andi Saputra',employeeId:'MLD001'}],employees,branches,departments:depts,shifts:[{id:1,name:'Pagi',start:'07:00',end:'15:00',tolerance:10},{id:2,name:'Siang',start:'15:00',end:'23:00',tolerance:10},{id:3,name:'Malam',start:'23:00',end:'07:00',tolerance:10}],attendance,leaves:[{id:1,employee:'MLD003',type:'Cuti tahunan',start:today,end:today,reason:'Keperluan keluarga',status:'Pending Admin'}],swaps:[{id:1,employee:'MLD004',partner:'MLD005',date:today,reason:'Keperluan pribadi',status:'Pending Admin'}],notifications:[{id:1,title:'Selamat datang di MLD Absensi',body:'Sistem absensi prototype siap digunakan.',date:today,read:false}],announcements:[{id:1,title:'Selamat datang di Media Lintas Data',body:'Gunakan aplikasi MLD Absensi untuk mencatat kehadiran dan administrasi karyawan.',date:today}],audit:[],schedules:[]}}
-function load(){
-  let data;
-  try { data=JSON.parse(localStorage.getItem(KEY))||seed(); } catch { data=seed(); }
-  const demoUsers=[
-    {email:'superadmin@mld.local',password:'mld123',role:'Super Admin',name:'Super Administrator',employeeId:'MLD000'},
+function seed(){const names=['Andi Saputra','Budi Santoso','Citra Lestari','Dewi Anggraini','Eko Pratama','Fajar Nugraha','Gita Permata','Hendra Wijaya','Intan Sari','Joko Susilo','Kiki Amelia','Lukman Hakim','Maya Putri','Nanda Akbar','Oki Setiawan','Putri Maharani','Rizky Ramadhan','Sinta Dewi','Teguh Firmansyah','Vina Oktavia'];const depts=['IT','Operasional','Finance','Human Resources'];const branches=[{id:1,name:'Kantor Pusat Jakarta',code:'JKT',address:'Jakarta Selatan',lat:-6.2251,lng:106.8107,radius:150,active:true},{id:2,name:'Cabang Bandung',code:'BDG',address:'Bandung, Jawa Barat',lat:-6.9175,lng:107.6191,radius:150,active:true},{id:3,name:'Cabang Surabaya',code:'SBY',address:'Surabaya, Jawa Timur',lat:-7.2575,lng:112.7521,radius:150,active:true}];const employees=names.map((name,i)=>({id:'MLD'+String(i+1).padStart(3,'0'),name,email:name.toLowerCase().replaceAll(' ','.')+'@mld.local',phone:'08'+String(1200000000+i),department:depts[i%4],position:['Staff','Supervisor','Officer','Coordinator'][i%4],branch:branches[i%3].id,role:i===0?'Admin':'Karyawan',status:'Aktif',joined:'2025-0'+(i%9+1)+'-01'}));const today=new Date().toISOString().slice(0,10);const attendance=[];for(let day=0;day<30;day++){const date=new Date();date.setDate(date.getDate()-day);const dateKey=date.toISOString().slice(0,10);employees.forEach((e,i)=>{if((i+day)%7===0)return;const late=(i+day)%5===0;attendance.push({id:Date.now()+day*100+i,employeeId:e.id,date:dateKey,checkIn:late?'08:17':'07:'+String(50+(i%10)).padStart(2,'0'),checkOut:day===0?'-':'15:02',status:late?'Terlambat':'Hadir',late:late?17:0,branch:e.branch})})}return{users:[{email:'superadmin@mld.local',password:'mld123',role:'Super Admin',name:'Super Administrator',employeeId:'MLD000'},{email:'admin@mld.local',password:'mld123',role:'Admin',name:'Admin MLD',employeeId:'MLD001'},{email:'karyawan@mld.local',password:'mld123',role:'Karyawan',name:'Andi Saputra',employeeId:'MLD001'}],employees,branches,departments:depts,shifts:[{id:1,name:'Pagi',start:'07:00',end:'15:00',tolerance:1０},{id:2,name:'Siang',start:'15:００',end:'２３:００',tolerance:１０},{id:3,name:'Malam',start:'２３:００',end:'０７:００',tolerance:１０}],attendance,leaves:[{id:１,employee:'MLD００３',type:'Cuti tahunan',start:today,end:today,reason:'Keperluan keluarga',status:'Pending Admin'}],swaps:[{id:１,employee:'MLD００４',partner:'MLD００５',date:today,reason:'Keperluan pribadi',status:'
+
     {email:'admin@mld.local',password:'mld123',role:'Admin',name:'Admin MLD',employeeId:'MLD001'},
     {email:'karyawan@mld.local',password:'mld123',role:'Karyawan',name:'Andi Saputra',employeeId:'MLD001'}
   ];
